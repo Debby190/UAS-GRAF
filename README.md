@@ -1,1 +1,5 @@
 # UAS-GRAF
+Proyek ini bertujuan untuk mengklasifikasikan tingkat konektivitas bandara ke dalam tiga kategori, yaitu rendah, sedang, dan tinggi menggunakan metode Graph Convolutional Network (GCN).
+Penelitian ini menggunakan dataset bandara (airports.csv) dan rute penerbangan (routes.csv) untuk membangun graf jaringan penerbangan. Setiap bandara direpresentasikan sebagai node, sedangkan rute penerbangan menjadi edge dengan bobot berdasarkan jumlah maskapai unik yang melayani setiap rute.
+Karena dataset tidak memiliki label konektivitas, pelabelan dilakukan menggunakan algoritma Fuzzy C-Means (FCM) berdasarkan nilai Degree Centrality untuk menghasilkan tiga kategori konektivitas. Label hasil clustering tersebut kemudian digunakan sebagai acuan dalam pelatihan dan evaluasi model GCN.
+Evaluasi model dilakukan menggunakan metrik Accuracy, Precision, Recall, F1-Score, Area Under the ROC Curve (AUC), dan Confusion Matrix untuk mengukur kemampuan model dalam memprediksi label hasil clustering.
